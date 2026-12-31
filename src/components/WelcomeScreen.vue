@@ -123,7 +123,7 @@ onUnmounted(() => {
     font-size: clamp(26px, 3.33vw, 64px);
     font-weight: 900;
     letter-spacing: 0;
-    background: url('../images/bg1.webp');
+    background: url('/images/bg1.webp');
     background-size: cover;
     background-attachment: fixed;
     -webkit-background-clip: text;
