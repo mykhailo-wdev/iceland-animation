@@ -1,42 +1,31 @@
-# iceland-animate
+# Iceland Animation
 
-This template should help get you started developing with Vue 3 in Vite.
+A landing page where a plane flies across the screen and reveals an Icelandic landscape as you scroll.
 
-## Recommended IDE Setup
+**[Live demo](https://mykhailo-wdev.github.io/iceland-animation/)**
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+![Plane flying across the screen and revealing an Icelandic valley](docs/preview.jpg)
 
-## Recommended Browser Setup
+## How it works
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **Scroll reveal:** a fixed layer with the plane moves sideways by the scroll distance and uncovers the photo behind it.
+- **Wave text:** two copies of the word are stacked, one outlined and one filled. The filled copy is cut with an animated `clip-path`.
+- **Photo inside text:** `background-clip: text` shows the landscape through the letters.
+- **No animation library:** only Vue and CSS.
 
-## Type Support for `.vue` Imports in TS
+## Tech stack
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+Vue 3 (Composition API), TypeScript, SCSS, Vite
 
-## Customize configuration
+## Run locally
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+Requires Node.js 20.19+ or 22.12+.
 
-## Project Setup
-
-```sh
+```bash
+git clone https://github.com/mykhailo-wdev/iceland-animation.git
+cd iceland-animation
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
+`npm run build` checks types and creates a production build. Each push to `main` deploys the site to GitHub Pages.
